@@ -1,20 +1,154 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 🔐 Secure Password Architect
 
-# Run and deploy your AI Studio app
+A Python-based application that helps users generate strong, secure passwords and evaluate password strength to enhance cybersecurity practices.
 
-This contains everything you need to run your app locally.
+---
 
-View your app in AI Studio: https://ai.studio/apps/28542bac-7d67-412a-9f32-69d3786a9fa7
+## 🚀 Features
 
-## Run Locally
+* 🔑 Generate strong and random passwords
+* 📏 Customize password length
+* 🔤 Include uppercase, lowercase, numbers, and symbols
+* 🛡️ Check password strength (Weak / Medium / Strong)
+* ⚡ Simple and user-friendly interface (CLI-based)
 
-**Prerequisites:**  Node.js
+---
 
+## 🛠️ Technologies Used
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+* Python 3
+* random module
+* string module
+
+---
+
+## 📦 Functionalities
+
+### 🔐 Password Generator
+
+* Generates secure passwords based on user preferences
+* Allows customization of:
+
+  * Length
+  * Characters (letters, digits, symbols)
+
+### 🛡️ Password Strength Checker
+
+* Evaluates password strength based on:
+
+  * Length
+  * Character variety
+* Provides feedback:
+
+  * Weak
+  * Medium
+  * Strong
+
+---
+
+## 📥 Installation
+
+1. Clone the repository:
+
+```bash id="1g7v4p"
+git clone https://github.com/your-username/secure-password-architect.git
+```
+
+2. Navigate into the project folder:
+
+```bash id="m2mrmw"
+cd secure-password-architect
+```
+
+3. Make sure Python is installed:
+
+```bash id="wpk5yy"
+python --version
+```
+
+---
+
+## ▶️ Usage
+
+1. Run the program:
+
+```bash id="t5n58q"
+python password_tool.py
+```
+
+2. Choose an option:
+
+```
+1. Generate Password
+2. Check Password Strength
+```
+
+3. Follow the prompts:
+
+* Enter desired password length
+* Choose character types
+* Or input a password to check strength
+
+---
+
+## 📂 Example
+
+### 🔑 Generated Password:
+
+```
+A@9kL#2pQx!
+```
+
+### 🛡️ Strength Check:
+
+```
+Password: A@9kL#2pQx!
+Strength: Strong
+```
+
+---
+
+## ⚠️ Notes
+
+* Avoid using common or predictable passwords
+* Always use a mix of characters for better security
+* Do not share your passwords
+
+---
+
+## 💡 Future Enhancements
+
+* Add GUI using Tkinter or PyQt
+* Save generated passwords securely
+* Add password history feature
+* Integrate encryption for storage
+* Add API integration for breach detection
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome!
+
+1. Fork the repository
+2. Create a new branch
+3. Make your changes
+4. Submit a pull request
+
+---
+
+## 👩‍💻 Author
+
+* Your Name
+
+---
+
+## 📜 License
+
+This project is licensed under the MIT License.
+
+---
+
+## ⭐ Support
+
+If you like this project, give it a ⭐ on GitHub!
